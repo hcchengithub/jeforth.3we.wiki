@@ -109,7 +109,7 @@ jeforth.hta include merge2.f
 
 ####The End
 
-Best online editor : *http://stackedit.io*
+Best online editor: *http://stackedit.io*
 
 
 
