@@ -94,7 +94,7 @@ More demo programs
 Use jeforth.3nd, 3 words engine jeforth for Node.js, to compile eforth.com ( eforth executable for 16 bits DOS)
 
  1. Working directory at jeforth.3we/. Setup the path to your Node.js executable node.exe 32 bits or 64 bits. Refer to jeforth.3we/jeforth.3nd.bat if you need an example.
- 2. Run: node.exe jeforth.3nd.js 86ef202.f bye
+ 2. Run: node.exe jeforth.3nd.js include 86ef202.f bye
  3. You got jeforth.3we/eforth.com
  4. My windows 8 is 32bits, so I can run eforth.com directly. If your Windows system has been 64 bits, you'll need a DOS virtual machine like vmware, virtual box, or I recommend DOSBox.
 
