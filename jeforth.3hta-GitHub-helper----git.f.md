@@ -4,7 +4,7 @@ jeforth.3hta GitHub helper
 ###git.f 利用 forth 的自由語法，幫助使用 GitHub。
 
 
-GitHub 功能強大，而且一邊用它還會一邊給你很多建議。已經仁盡義至了，但是根本記不住，用起來總是很茫然。今利用 jeforth 來管理這些命令跟建議、簡化指令、用中文名、為每組命令添加 help message、作筆記。不管 GitHub 再怎麼複雜難懂，用 git.f 把複雜難懂的 Git 命令改寫成 forth words，只要 study 一次就永遠不會再忘記了。您還是得 study 一次 GitHub，即使可以直接用我的 git.f 省下很多時間，可惜 jeforth.hta + git.f 不能幫你連這次的空夫也省掉。
+GitHub 功能強大，而且一邊用它還會一邊給你很多建議。已經仁盡義至了，但是根本記不住，用起來總是很茫然。今利用 jeforth 來管理這些命令跟建議、簡化指令、用中文名、為每組命令添加 help message、作筆記。不管 GitHub 再怎麼複雜難懂，用 git.f 把 Git 命令改寫成 forth words，只要 study 一次就永遠不會再忘記了。您還是得 study 一次 GitHub，即使可以直接用我的 git.f 省下很多時間，可惜 jeforth.hta + git.f 不能幫你連這次的空夫也省掉。
 ###jeforth.hta 是怎麼幫得上忙的
 
  1. 可以去執行別的程式，以我們的例子，我們要執行 Git Shell 也就是 powershell.exe。 
