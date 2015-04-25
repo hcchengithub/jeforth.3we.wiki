@@ -2,9 +2,7 @@
 jeforth.3we 跑 Box2dWeb demo program
 ----------
 
-請 click [demo 程式網址](http://figtaiwan.org/project/jeforth/jeforth.3we-master/index.html?include%20box2dweb-arrow.f)，把它跑起來。然後在畫面上任意 click 看「飛矢」飆射。我在 CSDN 找到 demo 程式，什麼都沒改，幾乎直接就在 jeforth.3htm 上跑了起來。
-
-感謝 金老師 指點，玩 HTML5 模擬真實世界可利用現成的「物理引擎」，眼睛一亮。我發現 Box2D.js 已經很久沒有維護了，隨後找到另有一版 Box2dWeb 更好用，且 CSDN 上有 RaymondCode 先生寫好的 demo。原始 HTML 檔很短很好懂:
+請 click [demo 程式網址](http://figtaiwan.org/project/jeforth/jeforth.3we-master/index.html?include%20box2dweb-arrow.f)，把它跑起來。然後在畫面上任意 click 看「飛矢」飆射。我在 CSDN 找到 demo 程式，什麼都沒改，幾乎直接就在 jeforth.3htm 上跑了起來。感謝 金老師 指點，玩 HTML5 模擬真實世界可利用現成的「物理引擎」，眼睛一亮。我發現 Box2D.js 已經很久沒有維護了，隨後找到另有一版 Box2dWeb 更好用，且 CSDN 上有 RaymondCode 先生寫好的 demo。原始 HTML 檔很短很好懂:
 
     <html>
     <head>
@@ -37,25 +35,30 @@ jeforth.3we 跑 Box2dWeb demo program
     js: init()
 
 
-射飛鏢 能簡單讓同好得見要感謝 燕南 的網站以及 ftp 所以我從蘇州可以（翻）過來直接放程式。但是有一好無兩好，不方便看 source code。請上 GitHub 把整套 source code 的 zip 檔抓下來解開後，不必灌任何東西就可以在 Windows 下執行： 
+因為我把整包東西都放好了，故執行 jeforth.3we 的 HTA 版、HTML 版、Node-webkit 版 copy-paste 上面這段 code 就可以執行「射飛鏢」。也可以不必灌任何東西就在 Windows 下直接執行： 
 
     jeforth.hta include box2dweb-arrow.f
 
-我特別錄好了講解： http://www.camdemy.com/media/19317 講解影片中提到的網址如下：jeforth source code http://github.com/hcchengithub/jeforth.3we Box2dWeb and the arrow demo already in the package.
+亦可。
+
+我特別錄好了講解： http://www.camdemy.com/media/19317
+
+jeforth source code http://github.com/hcchengithub/jeforth.3we Box2dWeb and the arrow demo already in the package.
 
 CSDN raymondcode 大作： [HTML5]使用Box2dWeb模拟飞行箭矢
 http://blog.csdn.net/raymondcode/article/details/8684222
 
+
 ###jeforth.3we basic usages videos.
-| No.   | Topic ||No.|Topic|
---------|----------||----|----|
-| 1  | [Opening](http://www.camdemy.com/media/19253)|                                  | 11 | [Tab auto-complete](http://www.camdemy.com/media/19263)|
-| 2  | [Run the HTML version online](http://www.camdemy.com/media/19254)|              | 12 | [Enter jump into the input box](http://www.camdemy.com/media/19264)|
-| 3  | [Run the HTML version on local computer](http://www.camdemy.com/media/19255)|   | 13 | [Up/Down recall command history](http://www.camdemy.com/media/19265)|
-| 4  | [Run the HTA version](http://www.camdemy.com/media/19256)|                      | 14 | [Alt-Up Reuse used commands](http://www.camdemy.com/media/19266)|
-| 5  | [Run Node.js and Node-Webkit version](http://www.camdemy.com/media/19257)|      | 15 | [Crtl- / Ctrl+ Zoom in/ Zoom out](http://www.camdemy.com/media/19267)|
-| 6  | [F2 inputbox edit mode](http://www.camdemy.com/media/19258)|                    | 16 | [Ctrl-Break stop all tasks](http://www.camdemy.com/media/19268)|
-| 7  | [F4 Copy marked string to inputbox](http://www.camdemy.com/media/19259)|        | 17 | [BackSpace trims the output box](http://www.camdemy.com/media/19269)|
-| 8  | [F5 Restart](http://www.camdemy.com/media/19260)|                               | 18 | [Help is helpful](http://www.camdemy.com/media/19270)|
-| 9  | [Bigger/Smaller input box](http://www.camdemy.com/media/19261)|                 | 19 | [jsc JavaScript Console](http://www.camdemy.com/media/19271)|
-| 10 | [Esc clear input box](http://www.camdemy.com/media/19262)|
+| No.   | Topic |No.|Topic|
+--------|----------|----|----
+| 1  | [Opening](http://www.camdemy.com/media/19253)                                  | 11 | [Tab auto-complete](http://www.camdemy.com/media/19263)|
+| 2  | [Run the HTML version online](http://www.camdemy.com/media/19254)              | 12 | [Enter jump into the input box](http://www.camdemy.com/media/19264)|
+| 3  | [Run the HTML version on local computer](http://www.camdemy.com/media/19255)   | 13 | [Up/Down recall command history](http://www.camdemy.com/media/19265)|
+| 4  | [Run the HTA version](http://www.camdemy.com/media/19256)                      | 14 | [Alt-Up Reuse used commands](http://www.camdemy.com/media/19266)|
+| 5  | [Run Node.js and Node-Webkit version](http://www.camdemy.com/media/19257)      | 15 | [Crtl- / Ctrl+ Zoom in/ Zoom out](http://www.camdemy.com/media/19267)|
+| 6  | [F2 inputbox edit mode](http://www.camdemy.com/media/19258)                    | 16 | [Ctrl-Break stop all tasks](http://www.camdemy.com/media/19268)|
+| 7  | [F4 Copy marked string to inputbox](http://www.camdemy.com/media/19259)        | 17 | [BackSpace trims the output box](http://www.camdemy.com/media/19269)|
+| 8  | [F5 Restart](http://www.camdemy.com/media/19260)                               | 18 | [Help is helpful](http://www.camdemy.com/media/19270)|
+| 9  | [Bigger/Smaller input box](http://www.camdemy.com/media/19261)                 | 19 | [jsc JavaScript Console](http://www.camdemy.com/media/19271)|
+| 10 | [Esc clear input box](http://www.camdemy.com/media/19262)
