@@ -1,3 +1,4 @@
+> Written with [StackEdit](https://stackedit.io/).
 
 jeforth.3we 跑 Box2dWeb demo program
 ----------
@@ -41,12 +42,9 @@ jeforth.3we 跑 Box2dWeb demo program
 
 亦可。
 
-我特別錄好了講解： http://www.camdemy.com/media/19317
-
-jeforth source code http://github.com/hcchengithub/jeforth.3we Box2dWeb and the arrow demo already in the package.
-
-CSDN raymondcode 大作： [HTML5]使用Box2dWeb模拟飞行箭矢
-http://blog.csdn.net/raymondcode/article/details/8684222
+* [我特別錄好了講解](http://www.camdemy.com/media/19317)
+* [ZIP download the jeforth source code](http://github.com/hcchengithub/jeforth.3we) Box2dWeb and the arrow demo already in the package.
+* CSDN raymondcode 大作：[[HTML5]使用Box2dWeb模拟飞行箭矢]( http://blog.csdn.net/raymondcode/article/details/8684222)
 
 
 ###jeforth.3we basic usages videos.
