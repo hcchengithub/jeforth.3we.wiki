@@ -39,3 +39,20 @@ The ( ) comment
 不怕用超長的中文名
 ###先編輯後執行用過的 Command Line 
 F2 hotkey toggle input box 的 EditMode
+
+
+***
+
+###jeforth.3we basic usages videos.
+| No.   | Topic |No.|Topic|
+--------|----------|----|----
+| 1  | [Opening](http://www.camdemy.com/media/19253)                                  | 11 | [Tab auto-complete](http://www.camdemy.com/media/19263)|
+| 2  | [Run the HTML version online](http://www.camdemy.com/media/19254)              | 12 | [Enter jump into the input box](http://www.camdemy.com/media/19264)|
+| 3  | [Run the HTML version on local computer](http://www.camdemy.com/media/19255)   | 13 | [Up/Down recall command history](http://www.camdemy.com/media/19265)|
+| 4  | [Run the HTA version](http://www.camdemy.com/media/19256)                      | 14 | [Alt-Up Reuse used commands](http://www.camdemy.com/media/19266)|
+| 5  | [Run Node.js and Node-Webkit version](http://www.camdemy.com/media/19257)      | 15 | [Crtl- / Ctrl+ Zoom in/ Zoom out](http://www.camdemy.com/media/19267)|
+| 6  | [F2 inputbox edit mode](http://www.camdemy.com/media/19258)                    | 16 | [Ctrl-Break stop all tasks](http://www.camdemy.com/media/19268)|
+| 7  | [F4 Copy marked string to inputbox](http://www.camdemy.com/media/19259)        | 17 | [BackSpace trims the output box](http://www.camdemy.com/media/19269)|
+| 8  | [F5 Restart](http://www.camdemy.com/media/19260)                               | 18 | [Help is helpful](http://www.camdemy.com/media/19270)|
+| 9  | [Bigger/Smaller input box](http://www.camdemy.com/media/19261)                 | 19 | [jsc JavaScript Console](http://www.camdemy.com/media/19271)|
+| 10 | [Esc clear input box](http://www.camdemy.com/media/19262)
