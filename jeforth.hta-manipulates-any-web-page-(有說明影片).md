@@ -46,7 +46,7 @@ jeforth.3we 會把所有 constant 跟 value 都放進以單一字母 g 為名的
 
 又或者,
 
-    s" g.ShellWindows.item(1).document.body.innerHTML . " jsEval 
+    s" g.ShellWindows.item(1).document.body.innerHTML" jsEval .
 
 以及
 
