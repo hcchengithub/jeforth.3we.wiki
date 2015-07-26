@@ -1,5 +1,7 @@
 上回介紹透過 jeforth.hta 來操作 GitHub ，顯示經由 jeforth.hta + git.f + help command 來操作可以有效駕馭難懂的系統，但它的能力遠不止於此。
 
+影片: [抓 jeforth.3we 整包下來執行 jeforth.hta。](http://www.camdemy.com/media/19256)
+
 Demo : 清理網頁上的 garbage
 =============
 請先看 demo 影片 http://www.camdemy.com/media/20197
