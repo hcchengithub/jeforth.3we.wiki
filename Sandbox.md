@@ -1,3 +1,6 @@
+
+兩個方括號 【【pictures/fig1.png】】 就是參考自己 Wiki 裡面的東西。
+
 [[pictures/fig1.png]] https://github.com/hcchengithub/jeforth.3we/wiki/pictures/fig1.png
 
 [[pictures/fig2.png]] https://github.com/hcchengithub/jeforth.3we/wiki/pictures/fig2.png
