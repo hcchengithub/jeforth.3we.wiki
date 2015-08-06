@@ -7,7 +7,7 @@ HTA 是針對 Windows 族系提供十分類似 Node-Webkit 解除重重限制的
 範例一、重複做一件事
 ====
 
-###影片講解
+###[影片講解](http://www.camdemy.com/media/20268)
 
 這個例子在 excel 上，沿著 C column 事先填妥的每個序號 1, 2, 3, . . . 右邊填上一個亂數。表演 jeforth.hta 重複做一件事的實例。
 
@@ -22,12 +22,12 @@ Fig-1, C column 事先填妥的一行序號，excel 目前 focus 在第一個序
 Fig2, 結果變這樣，注意 focus 已經跑到最下面處。
 >![fig2](https://github.com/hcchengithub/jeforth.3we/wiki/pictures/fig2.png) 
 
-詳細說明請看影片講解。
+詳細說明請看[影片講解](http://www.camdemy.com/media/20268)。以前剛剛寫出 rewind 命令時也[介紹過它](http://www.camdemy.com/media/19107)。
 
 範例二、重複做一件不知道該怎麼叫 excel 去做的事
 ====
 
-###影片講解
+###[影片講解](http://www.camdemy.com/media/20262)
 
 Fig3, 這個工作上遇到的實際例子中，拿到手的 excel 表一看差點昏倒，因為其中有一欄中兩個資料被呈現在同一格 cell 裡，例如下圖 Fig3 裡 94/100.0 其實是 94 與 100.0 兩個資料。如何把它拆成兩 column？
 
@@ -46,7 +46,7 @@ Fig3, 原始資料一格裡放了兩個數字，怎麼把它們拆開?
 Fig4, 上面程式完成任務。 Focused cell 移動到了原始 column 的最下方。
 >![fig4](https://github.com/hcchengithub/jeforth.3we/wiki/pictures/fig4.png)
 
-影片講解有詳細說明。
+[影片講解](http://www.camdemy.com/media/20262)有詳細說明。
 
 範例三、讓 excel 自動抓取股價
 ====
