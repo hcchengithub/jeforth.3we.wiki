@@ -22,7 +22,7 @@ Fig-1, C column 事先填妥的一行序號，excel 目前 focus 在第一個序
 Fig2, 結果變這樣，注意 focus 已經跑到最下面處。
 >![fig2](https://github.com/hcchengithub/jeforth.3we/wiki/pictures/fig2.png) 
 
-詳細說明請看[影片講解](http://www.camdemy.com/media/20268)。以前剛剛寫出 rewind 命令時也[介紹過它](http://www.camdemy.com/media/19107)。
+實際操作請看[影片講解](http://www.camdemy.com/media/20268)。以前剛剛寫出 rewind 命令時也[介紹過它](http://www.camdemy.com/media/19107)。
 
 範例二、重複做一件不知道該怎麼叫 excel 去做的事
 ====
@@ -46,7 +46,7 @@ Fig3, 原始資料一格裡放了兩個數字，怎麼把它們拆開?
 Fig4, 上面程式完成任務。 Focused cell 移動到了原始 column 的最下方。
 >![fig4](https://github.com/hcchengithub/jeforth.3we/wiki/pictures/fig4.png)
 
-[影片講解](http://www.camdemy.com/media/20262)有詳細說明。
+進[影片講解](http://www.camdemy.com/media/20262)看實際操作。
 
 範例三、讓 excel 自動抓取股價
 ====
@@ -101,12 +101,12 @@ Fig9, 第二條 column 完成的結果。
 Fig10, 四條 column 都跑完經徹底 recalculate 的結果。
 >![fig10](https://github.com/hcchengithub/jeforth.3we/wiki/pictures/fig10.png)
 
-[影片講解](http://www.camdemy.com/media/20271)有詳細的說明。
+到[影片講解](http://www.camdemy.com/media/20271)看實際操作。
 
 範例四、哭笑不得的 text to column
 ====
 
-###影片講解
+###[影片講解](http://www.camdemy.com/media/20272)
 
 Copy-Paste data 進 Excel 有時候很挫折。有時候 excel 會正確地自動分欄，這時候是 100分。有時候它不自動分欄，咱手動用 excel 的 "Text to columns" 來完成分欄動作亦可。最令人哭笑不得者，他堅持要自動分欄，卻篤定地分錯了！真不知道該怎麼辦？
 
