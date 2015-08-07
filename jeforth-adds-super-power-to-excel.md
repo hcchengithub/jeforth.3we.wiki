@@ -101,7 +101,7 @@ Fig9, 第二條 column 完成的結果。
 Fig10, 四條 column 都跑完經徹底 recalculate 的結果。
 >![fig10](https://github.com/hcchengithub/jeforth.3we/wiki/pictures/fig10.png)
 
-影片講解有詳細的說明。
+[影片講解](http://www.camdemy.com/media/20271)有詳細的說明。
 
 範例四、哭笑不得的 text to column
 ====
