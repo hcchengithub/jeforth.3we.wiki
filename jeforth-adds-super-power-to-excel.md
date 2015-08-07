@@ -50,7 +50,7 @@ Fig4, 上面程式完成任務。 Focused cell 移動到了原始 column 的最�
 
 範例三、讓 excel 自動抓取股價
 ====
-###影片講解
+###[影片講解](http://www.camdemy.com/media/20271)
 
 證券公司都會提供【看盤軟體】，這些軟體可能有介面可以讓 user 玩 automation。富邦證券提供的看盤軟體是【富邦 e01】有 support "DDE" 讓 user 從 excel 裡經由【富邦 e01】獲取想要的資料。方法很簡單，以查股票公司名稱為例，在 excel 隨便一格填寫如下 formula : 
 
