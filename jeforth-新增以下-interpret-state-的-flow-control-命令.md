@@ -8,6 +8,12 @@
 
 早先介紹過的 cut , rewind 等相關命令顯得簡陋，別再用了。
 
+##Example: 
+十進制 0 .. 100 轉成 八進制。 Copy-paste 以下程式到上述網頁上的 jeforth 去執行。 
+
+    101 ?dup [if] dup [for] dup r@ - ( COUNT i ) dup 10 base! 3 .0r ."  -> " 8 base! 3 .0r cr ( COUNT ) [next] drop [then] 10 base!
+    
+
 ----
 
 以上純在網頁上即可執行，爽哥、阿貴先後都在 jeforth.**hta** 上碰到 "Safety Settings on this computer prohibit accessing a data source on another domain" 的問題，很抱歉，害我都不好意思再推最好用的 HTA 了。 我很想知道答案，但這個問題與 jeforth 無關，且可能是 Windows 7 (以及更早) 的環境才會發生？ 歡迎提供線索。求助 [Stackoverflow](http://stackoverflow.com/questions/32177060/hta-safety-settings-on-this-computer-prohibit-accessing-a-data-source-on-anot?noredirect=1#comment52275620_32177060)  & [MSDN](https://social.msdn.microsoft.com/Forums/en-US/becc982a-b693-49bb-8fb0-95847a3e96c7/hta-safety-settings-on-this-computer-prohibit-accessing-a-data-source-on-another-domain?forum=scripting) 中。
