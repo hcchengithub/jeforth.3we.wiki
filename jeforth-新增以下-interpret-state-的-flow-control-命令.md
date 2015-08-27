@@ -1,3 +1,5 @@
+我喜歡用 forth 的 interpret state 做事，甚麼小事都用。日常生活本該寫個程式處理的往往因為寫程式太麻煩只好繞遠路避開寫程式，即使是用 forth 也是這樣。讓 forth interpret state 具備 [if][else][then], [begin][again], [begin][until], [for][next] 等命令就不一樣了。可以在 interpret state 嘗試幾下把事情搞定，比定義一堆 word 感覺更即興自然。
+
 #jeforth 新增以下 interpret state 的 flow control 命令
 
     [begin] , [again] , [until] , [for] , [next] 
