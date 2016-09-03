@@ -1,7 +1,4 @@
-How to clone a repo's wiki
-==========================
-
-D:\\> **git clone https://github.com/hcchengithub/jeforth.3we.wiki**
+C:\\Users\\hcche\\Documents\\GitHub> **git clone https://github.com/hcchengithub/jeforth.3we.wiki**
 ```
 Cloning into 'jeforth.3we.wiki'...
 remote: Counting objects: 130, done.
