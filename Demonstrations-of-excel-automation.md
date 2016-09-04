@@ -27,7 +27,7 @@ Try this command line on jeforth.3hta:
 
     cell@ 1+ 1 0 offset :: value=pop()  
 
-You get the result to the right of the cell you worked on. ```1 0 offset``` is to get the cell object offset 1 cell to the right of the active cell (the 8727) and offset 0 cell down to it. To the 8727 cell (B3), ```1 0 offset``` is C4, ```1 1 offset``` is D4, and ```-1 -1 offset``` is A2. So ```1 0 offset```, in this example, gets the C3 cell object at the TOS (top of the data stack) of the jeforth VM. The following ```:: value=pop()``` is like ```pop().value=pop()``` while the first ```pop()``` is the cell object of C3 and the 2'nd ```pop()``` is the number 8728. 
+You get the result to the right of the cell you worked on. ```1 0 offset``` is to get the cell object offset 1 cell to the right of the active cell (the 8727) and offset 0 cell down to it. To the 8727 cell (B3), ```1 1 offset``` is C4, ```2 1 offset``` is D4, and ```-1 -1 offset``` is A2. So ```1 0 offset```, in this example, gets the C3 cell object and leaves it at the TOS (top of the data stack) of the jeforth VM. The following ```:: value=pop()``` is like ```pop().value=pop()``` while the first ```pop()``` is the cell object of C3 and the 2'nd ```pop()``` is the number 8728. 
 
 Result of the example is like this:
 
@@ -42,13 +42,13 @@ Now do the same thing to the entire column.
 Try this command line on jeforth.3hta:
 
     [begin] @?stop cell@ 1+ 1 0 offset :: value=pop() down 10 nap [again] 
-Where ```[begin] ... [again]``` is an interpret state infinit loop of jeforth. When running a loop it's good to always have some sleeps to allow JavaScript host to do its jobs. That's what the ```10 nap``` is for to have 10 milliseconds sleep for every loop.
+Where ```[begin] ... [again]``` is an interpret state infinit loop of jeforth. When running a loop it's good to always have some sleeps to allow JavaScript host to do its jobs. That's what the ```10 nap``` is for to have 10 milliseconds sleep for every loop, although it may not be necessary in this small case.
 
 ```@?stop``` checkes the active cell if it's empty then stop jeforth from going on executing the command line (the Forth TIB). And finally the ```down``` simply moves the active cell down a row. 
 
 This is the result:
 
-[[pictures/demonstrations of excel automation/fig3.png]]
+[[pictures/demonstrations of excel automation/fig4.png]]
 
 Ex.4
 ====
@@ -68,6 +68,6 @@ This is the result:
 
 -- END --
 
-H.C. Chen hcchen5600@gmail.com
-jeforth.3we http://github.com/hcchengithub/jeforth.3we
-FigTaiwan http://www.figtaiwan.org/
+- H.C. Chen hcchen5600@gmail.com
+- jeforth.3we http://github.com/hcchengithub/jeforth.3we
+- FigTaiwan http://www.figtaiwan.org/
