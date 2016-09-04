@@ -27,7 +27,7 @@ Among the many applications, jeforth for web page (jeforth.3htm) can run on your
 <br>
 #### [Markdown editor](http://note.youdao.com/yws/public/redirect/share?id=1a8a342f3a9c1e0622a6050480af28b7&type=false)
 
-NW.js can access files in your local computer that allows jeforth.3nw to do things web browsers can't do. For example, [SimpleMDE](https://simplemde.com) is a Markdown Editor that works fine on jeofrth.3nw (NW.js application). To try this, you need to get the project downloaded to your computer.
+NW.js can access files in your local computer that allows jeforth.3nw to do things web browsers can't do. For example, [SimpleMDE](https://simplemde.com) is a Markdown Editor that works fine on jeofrth.3nw (NW.js application).
 
 ![enter image description here](https://raw.githubusercontent.com/wiki/hcchengithub/jeforth.3we/pictures/demo%203nw%20mde%20editor.JPG)
 
