@@ -4,6 +4,6 @@ jeforth applications often need their own **home directory**. Chrome App and Chr
 
 This batch program **~\GitHub\jeforth.3we\batch.bat** creates application directories: ~\GitHub\jeforth.3ca, ~\GitHub\jeforth.3ce, ~\GitHub\jeforth.3hta, ~\GitHub\jeforth.3nw, and ~\GitHub\jeforth.3nd, they are mirrors of subset of jeforth.3we, where "~\GitHub\" represents a referenced directory address. It's safe to delete application directories. Run setup.bat again to rebuild them if any of them are not existing. setup.bat won't rebuild existing application if its directory is already existing.
 
-Note! This batch must be "Run as administrator" due to privilege commands like mklink.exe and fsutil.exe are utilized. Right click setup.bat and select "Run as administrator" to run it.
+Note! This batch program must be "Run as administrator" due to privilege commands like mklink.exe and fsutil.exe are utilized. Right click setup.bat and select "Run as administrator" to run it.
 
 H.C. Chen 13:24 2016-11-22
