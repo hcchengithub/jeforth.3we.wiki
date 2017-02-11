@@ -2,9 +2,10 @@
 兩個方括號 【【pictures/fig1.png】】 就是參考自己 Wiki 裡面的東西。If is a picture then it would be shown as a picture; if is a page then as a hyperlink.
 
 For example : ```[[setup.bat]]``` is the [[setup.bat]] page in wiki.<br> 
-And ```[[pictures/fig1.png]]``` is a picture in wiki<br>
+And ```[[pictures/fig1.png]]``` is a picture in wiki. Where **jeforth.3we.wiki**, like jeforth.3we, is a stand alone GitHub repository. Add/remove files and sub-directories just as usual. What is special is that things in jeforth.3we.wiki can be reached by double brackets as mentioned above.<br>
 [[pictures/fig1.png]]<br>
-Documents in repository can be also linked and visited
+Documents in repository can be also linked and visited. For example: <br>
+```[This](doc/README.md/h2o.png)``` is [a picture](doc/README.md/h2o.png)
 
 <h3> Can HTML be used?</h3>
 how about<br>
