@@ -1,6 +1,11 @@
 
 兩個方括號 【【pictures/fig1.png】】 就是參考自己 Wiki 裡面的東西。If is a picture then it would be shown as a picture; if is a page then as a hyperlink.
 
+For example : ```[[setup.bat]]``` is the [[setup.bat]] page in wiki.<br> 
+And ```[[pictures/fig1.png]]``` is a picture in wiki<br>
+[[pictures/fig1.png]]<br>
+Documents in repository can be also linked and visited
+
 <h3> Can HTML be used?</h3>
 how about<br>
 a line break and a horizantal line?
