@@ -3,7 +3,7 @@
 jeforth.3we 跑 Box2dWeb demo program
 ----------
 
-請 click [demo 程式網址](http://figtaiwan.org/project/jeforth/jeforth.3we-master/index.html?include%20box2dweb-arrow.f)，把它跑起來。然後在畫面上任意 click 看「飛矢」飆射。我在 CSDN 找到 demo 程式，什麼都沒改，幾乎直接就在 jeforth.3htm 上跑了起來。感謝 金老師 指點，玩 HTML5 模擬真實世界可利用現成的「物理引擎」，眼睛一亮。我發現 Box2D.js 已經很久沒有維護了，隨後找到另有一版 Box2dWeb 更好用，且 CSDN 上有 RaymondCode 先生寫好的 demo。原始 HTML 檔很短很好懂:
+請 click [demo 程式網址](https://rawgit.com/hcchengithub/jeforth.3we/master/index.html?include%20box2dweb-arrow.f)，把它跑起來。然後在畫面上任意 click 看「飛矢」飆射。我在 CSDN 找到 demo 程式，什麼都沒改，幾乎直接就在 jeforth.3htm 上跑了起來。感謝 金老師 指點，玩 HTML5 模擬真實世界可利用現成的「物理引擎」，眼睛一亮。我發現 Box2D.js 已經很久沒有維護了，隨後找到另有一版 Box2dWeb 更好用，且 CSDN 上有 RaymondCode 先生寫好的 demo。原始 HTML 檔很短很好懂:
 
     <html>
     <head>
