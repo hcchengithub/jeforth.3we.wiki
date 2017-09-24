@@ -1,4 +1,8 @@
 
+貼圖
+
+![貼圖](https://github.com/wiki/hcchengithub/jeforth.3we/projectk/wiki-projectk-1.JPG)
+
 兩個方括號 【【pictures/fig1.png】】 就是參考自己 Wiki 裡面的東西。If is a picture then it will be shown as a picture; if is a page then a hyperlink. For example : ```[[setup.bat]]``` is the [[setup.bat]] page in wiki. See, it's a hyperlink.  
 ```[[pictures/fig2.png]]``` is a picture in wiki and it's shown as a picture directly<br>
 [[pictures/fig2.png]]<br> 
