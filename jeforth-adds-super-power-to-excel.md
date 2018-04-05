@@ -1,13 +1,13 @@
 
 HTA 是針對 Windows 族系提供十分類似 Node-Webkit 解除重重限制的應用。jeforth 的 HTA 版沿用 Microsoft 所提供的眾多功能在 Windows 上最實用。先前介紹過可以跑網路上的 VBscript / JScript / JavaScript 範例、操控 IE 網頁、餵 keyboard / mouse 給別的程式等等。今天所要介紹的是針對試算表程式 Excel 的應用。
 
-###影片: [抓 jeforth.3we 整包下來執行 jeforth.hta。](http://www.camdemy.com/media/19256)
+### 影片: [抓 jeforth.3we 整包下來執行 jeforth.hta。](http://www.camdemy.com/media/19256)
 
 
 範例一、重複做一件事
 ====
 
-###[影片講解](http://www.camdemy.com/media/20268)
+### [影片講解](http://www.camdemy.com/media/20268)
 
 這個例子在 excel 上，沿著 C column 事先填妥的每個序號 1, 2, 3, . . . 右邊填上一個亂數。表演 jeforth.hta 重複做一件事的實例。
 
@@ -27,7 +27,7 @@ Fig2, 結果變這樣，注意 focus 已經跑到最下面處。
 範例二、重複做一件不知道該怎麼叫 excel 去做的事
 ====
 
-###[影片講解](http://www.camdemy.com/media/20262)
+### [影片講解](http://www.camdemy.com/media/20262)
 
 Fig3, 這個工作上遇到的實際例子中，拿到手的 excel 表一看差點昏倒，因為其中有一欄中兩個資料被呈現在同一格 cell 裡，例如下圖 Fig3 裡 94/100.0 其實是 94 與 100.0 兩個資料。如何把它拆成兩 column？
 
@@ -50,7 +50,7 @@ Fig4, 上面程式完成任務。 Focused cell 移動到了原始 column 的最�
 
 範例三、讓 excel 自動抓取股價
 ====
-###[影片講解](http://www.camdemy.com/media/20271)
+### [影片講解](http://www.camdemy.com/media/20271)
 
 證券公司都會提供【看盤軟體】，這些軟體可能有介面可以讓 user 玩 automation。富邦證券提供的看盤軟體是【富邦 e01】有 support "DDE" 讓 user 從 excel 裡經由【富邦 e01】獲取想要的資料。方法很簡單，以查股票公司名稱為例，在 excel 隨便一格填寫如下 formula : 
 
@@ -106,7 +106,7 @@ Fig10, 四條 column 都跑完經徹底 recalculate 的結果。
 範例四、哭笑不得的 text to column
 ====
 
-###[影片講解](http://www.camdemy.com/media/20272)
+### [影片講解](http://www.camdemy.com/media/20272)
 
 Copy-Paste data 進 Excel 有時候很挫折。有時候 excel 會正確地自動分欄，這時候是 100分。有時候它不自動分欄，咱手動用 excel 的 "Text to columns" 來完成分欄動作亦可。最令人哭笑不得者，他堅持要自動分欄，卻篤定地分錯了！真不知道該怎麼辦？
 
