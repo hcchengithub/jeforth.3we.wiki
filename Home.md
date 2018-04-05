@@ -10,9 +10,9 @@ Welcome to the jeforth.3we wiki!
 
 * [[jeforth 新增以下 interpret state 的 flow control 命令]]
 
-* [[jeforth.3we 跑 Box2dWeb demo program 射飛鏢]]
+* [[jeforth.3we Box2dWeb demo]]
 
-* [[jeforth.3hta GitHub helper git.f]]
+* [[jeforth.3hta GitHub helper]]
 
 * [[jeforth.hta manipulates any web page (有說明影片)]]
 
